@@ -6,6 +6,19 @@ All notable changes to `phil/saml-sp` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.4-alpha - 2026-12-16
+
+### Changed
+
+- Requires `phil/safe-http` 0.5 and `phil/url` 0.2, the minor versions published on 2026-12-15, and no earlier ones.
+
+### Security
+
+- The `validUntil` of identity provider metadata is the earliest of the `EntitiesDescriptor` that carries the entity,
+  of the entity and of its `IDPSSODescriptor`: the expiry of a federation aggregate was ignored, so that the loader
+  kept trusting the certificates and services of an expired aggregate.
+- Requires `phil/safe-http` 0.5.1-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.3-alpha - 2026-12-11
 
 ### Changed

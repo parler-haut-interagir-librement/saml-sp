@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=5a4c502abd7ebb372d71195fd60449a24b1d641ac1ba2944564aefc6c56df547 -->
+<!-- phil-dev source-sha256=227a5034e69434ed8510b2637d23898f5839eff89bb55a5ddadd5c368df0b242 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `phil/saml-sp` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `phil/safe-http` 0.5 et `phil/url` 0.2, les versions mineures publiées le 2026-12-15, et aucune plus ancienne.
+
+### Sécurité
+
+- Le `validUntil` des métadonnées d'un fournisseur d'identité est le plus proche de l'`EntitiesDescriptor` qui porte
+  l'entité, de l'entité et de son `IDPSSODescriptor` : l'expiration d'un agrégat de fédération était ignorée, si bien
+  que le chargeur se fiait encore aux certificats et aux services d'un agrégat expiré.
+- Exige `phil/safe-http` 0.5.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.3-alpha - 2026-12-11
 
