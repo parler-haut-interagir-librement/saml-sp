@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=227a5034e69434ed8510b2637d23898f5839eff89bb55a5ddadd5c368df0b242 -->
+<!-- phil-dev source-sha256=b26a3032ae0716c0bfc24ac998e3dc6966501b9e89d60b8d0d3d473d2f095a43 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `phil/saml-sp` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2026-12-18
+
+### Modifié
+
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
 
 ## 0.1.4-alpha - 2026-12-16
 
